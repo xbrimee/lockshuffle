@@ -1,0 +1,7 @@
+* text=auto
+# Les fichiers lancés par cmd.exe et wscript.exe gardent des fins de ligne Windows,
+# même dans le zip téléchargé depuis GitHub.
+*.cmd text eol=crlf
+*.vbs text eol=crlf
+*.ps1 text eol=crlf
+*.psm1 text eol=crlf
