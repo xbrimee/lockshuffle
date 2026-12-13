@@ -1,0 +1,12 @@
+# Donnees locales (si on lance les scripts depuis le depot)
+*.log
+etat.json
+config.json
+cache/
+
+# Images de test personnelles
+*.jpg
+*.jpeg
+*.png
+!docs/*.jpg
+!docs/*.png
